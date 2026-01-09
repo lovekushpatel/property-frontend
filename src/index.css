@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* --- PROFESSIONAL SOBER THEME (Slate & Indigo) --- */
+    
+    /* Main Background: Soft Blue-Gray */
+    --background: 210 40% 98%; 
+    
+    /* Text: Deep Dark Blue-Gray (Soft Black) */
+    --foreground: 222.2 47.4% 11.2%;
+
+    /* Cards: Pure White */
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 47.4% 11.2%;
+
+    /* Popovers: Pure White */
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    /* Primary: Professional Indigo (Trustworthy Color) */
+    --primary: 221.2 83.2% 53.3%; /* #2563eb */
+    --primary-foreground: 210 40% 98%;
+
+    /* Secondary: Light Slate */
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    /* Muted Text */
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    /* Accent */
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    /* Status Colors (Sober Versions) */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    
+    --success: 142 70% 45%; 
+    --warning: 38 92% 50%;
+
+    /* Borders */
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+
+    --radius: 0.5rem; /* Thoda sharp corners for professional look */
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 16% 47%;
+    --sidebar-primary: 221.2 83.2% 53.3%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 96.1%;
+    --sidebar-accent-foreground: 222.2 47.4% 11.2%;
+    --sidebar-border: 214.3 31.8% 91.4%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Inter', sans-serif; /* Clean Font */
+  }
+}
+
+@layer components {
+  /* Clean Card Style */
+  .glass-card {
+    @apply bg-white border border-slate-200 shadow-sm rounded-xl transition-all duration-200;
+  }
+
+  /* Stat Card Specific */
+  .stat-card {
+    @apply bg-white p-6 rounded-xl border border-slate-200 shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-1;
+  }
+
+  /* Gradient Text for Logo */
+  .gradient-text {
+    @apply text-blue-700 font-extrabold tracking-tight;
+  }
+
+  /* Navigation Items */
+  .nav-item {
+    @apply flex items-center gap-3 px-4 py-2.5 rounded-lg text-slate-600 font-medium transition-all duration-200 mx-2;
+  }
+
+  .nav-item:hover {
+    @apply bg-slate-100 text-slate-900;
+  }
+
+  .nav-item.active {
+    @apply bg-blue-50 text-blue-700 border-l-4 border-blue-600 rounded-l-sm;
+  }
+
+  /* Badges - Pastel Colors */
+  .badge-success {
+    @apply bg-emerald-50 text-emerald-700 border border-emerald-200 font-medium;
+  }
+  .badge-warning {
+    @apply bg-amber-50 text-amber-700 border border-amber-200 font-medium;
+  }
+  .badge-destructive {
+    @apply bg-rose-50 text-rose-700 border border-rose-200 font-medium;
+  }
+  .badge-info {
+    @apply bg-sky-50 text-sky-700 border border-sky-200 font-medium;
+  }
+}
